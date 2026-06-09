@@ -1,6 +1,7 @@
 import React from 'react';
 import { motion } from 'framer-motion';
-import { Terminal, Database, ShieldCheck, Flame, GitFork, Award } from 'lucide-react';
+import { Terminal, Database, ShieldCheck, Flame, GitFork, Award, ExternalLink } from 'lucide-react';
+import { GithubIcon } from './BrandIcons';
 import { portfolioData } from '../data/portfolioData';
 
 // Helper to assign icons to lab projects
@@ -70,9 +71,33 @@ export default function AILab() {
                     <div className="w-8 h-8 rounded-lg bg-neon-pink/5 border border-neon-pink/15 flex items-center justify-center text-neon-pink group-hover:rotate-6 transition-transform">
                       <Icon className="w-4.5 h-4.5" />
                     </div>
-                    <span className="text-[10px] font-mono text-slate-400 border border-slate-200 dark:border-slate-800 bg-slate-100/50 dark:bg-white/5 px-2 py-0.5 rounded">
-                      Lab #{proj.id}
-                    </span>
+                    <div className="flex items-center gap-2">
+                      {proj.github && (
+                        <a
+                          href={proj.github}
+                          target="_blank"
+                          rel="noopener noreferrer"
+                          className="p-1.5 rounded border border-slate-200 dark:border-slate-800 text-slate-400 hover:text-neon-pink hover:border-neon-pink/30 bg-slate-100/50 dark:bg-white/5 transition-all hover:scale-105"
+                          title="View Repository"
+                        >
+                          <GithubIcon className="w-3.5 h-3.5" />
+                        </a>
+                      )}
+                      {proj.demo && (
+                        <a
+                          href={proj.demo}
+                          target="_blank"
+                          rel="noopener noreferrer"
+                          className="p-1.5 rounded border border-slate-200 dark:border-slate-800 text-slate-400 hover:text-neon-pink hover:border-neon-pink/30 bg-slate-100/50 dark:bg-white/5 transition-all hover:scale-105"
+                          title="Live Demo"
+                        >
+                          <ExternalLink className="w-3.5 h-3.5" />
+                        </a>
+                      )}
+                      <span className="text-[10px] font-mono text-slate-400 border border-slate-200 dark:border-slate-800 bg-slate-100/50 dark:bg-white/5 px-2 py-0.5 rounded">
+                        Lab #{proj.id}
+                      </span>
+                    </div>
                   </div>
 
                   {/* Title & Description */}

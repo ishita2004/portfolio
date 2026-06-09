@@ -70,8 +70,8 @@ export const portfolioData = {
         "Tracked and analyzed 50+ business KPIs automatically",
         "Delivered automated buy/sell recommendations for inventory optimization"
       ],
-      github: "https://github.com/ishitax2004/smartbiziq",
-      demo: "#"
+      github: "https://github.com/ishita2004/smartbiziq",
+      demo: "https://smartbiziq.vercel.app/"
     },
     {
       id: "investoranalysis",
@@ -101,7 +101,7 @@ export const portfolioData = {
         "Precise AI-driven buy/sell signals based on historical patterns",
         "Streamlined budget tracking and expense monitoring"
       ],
-      github: "https://github.com/ishitax2004/InvestorAnalysis",
+      github: "https://github.com/ishita2004/InvestorAnalysis",
       demo: "#"
     },
     {
@@ -130,7 +130,7 @@ export const portfolioData = {
         "Dynamic mood coordination across three specialized CrewAI agents",
         "Real-time emotion predictions with high classification confidence scores"
       ],
-      github: "https://github.com/ishitax2004/AI_Video_Repurposer", // Maps to AI_Video_Repurposer or similar
+      github: "https://github.com/ishita2004/AI_Video_Repurposer", // Maps to AI_Video_Repurposer or similar
       demo: "#"
     }
   ],
@@ -142,7 +142,9 @@ export const portfolioData = {
       description: "Built a complete machine learning pipeline for sentiment classification using NLP techniques and deployed it through a FastAPI-based REST service.",
       techStack: ["Python", "Scikit-learn", "FastAPI", "NLTK", "Docker"],
       concepts: ["TF-IDF", "Feature Engineering", "Classification", "API Deployment"],
-      metrics: "91% F1-score | <20ms inference time"
+      metrics: "91% F1-score | <20ms inference time",
+      github: "https://github.com/ishita2004/sentiment-api",
+      demo: "https://sentiment-api-h5kf.onrender.com"
     },
     {
       id: 5,
@@ -158,7 +160,9 @@ export const portfolioData = {
       description: "Built a tool-calling AI agent capable of planning, reasoning, performing web research, and generating structured reports autonomously.",
       techStack: ["LangGraph", "LangChain", "OpenAI", "Tavily Search", "Python"],
       concepts: ["ReAct Framework", "Tool Calling", "Agentic Workflows", "Memory Systems"],
-      metrics: "Multi-loop reasoning | Automated search synthesis"
+      metrics: "Multi-loop reasoning | Automated search synthesis",
+      github: "https://github.com/ishita2004/ai_agent",
+      demo: "https://aiagent-b2jce5enxzz7etvhpnq5uw.streamlit.app/"
     },
     {
       id: 7,
